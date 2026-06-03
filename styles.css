@@ -1,0 +1,224 @@
+/* ==========================================================================
+   Custom Style Rules & Scroll-Driven Animations
+   ========================================================================== */
+
+/* Modern Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #070a13;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 5px;
+  border: 2px solid #070a13;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
+
+/* Custom CSS Variables & Utility Styles */
+:root {
+  --teal-glow: rgba(13, 148, 136, 0.15);
+  --indigo-glow: rgba(79, 70, 229, 0.15);
+}
+
+/* Base Styles */
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Parallax Setup */
+.parallax-container {
+  overflow: clip;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.parallax-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 120%; /* Slightly taller to allow translation without revealing edges */
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+}
+
+.bg-layer {
+  transform: translateY(0);
+}
+
+.mid-layer {
+  transform: translateY(0);
+  pointer-events: none;
+}
+
+/* Floating Animations for Tech Nodes */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(2deg); }
+}
+@keyframes float-medium {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-25px) rotate(-3deg); }
+}
+@keyframes float-fast {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-35px) rotate(1deg); }
+}
+
+.animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+.animate-float-medium {
+  animation: float-medium 5s ease-in-out infinite;
+}
+.animate-float-fast {
+  animation: float-fast 4s ease-in-out infinite;
+}
+
+/* Custom hover effects for project and skill cards */
+.project-card, .skill-category-card {
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card::before, .skill-category-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(to bottom right, rgba(255,255,255,0.1), rgba(255,255,255,0.02));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(13, 148, 136, 0.4);
+  box-shadow: 0 20px 40px -15px rgba(13, 148, 136, 0.15);
+}
+
+.project-card:hover::before {
+  background: linear-gradient(to bottom right, #0d9488, #4f46e5);
+}
+
+.skill-category-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 70, 229, 0.4);
+  box-shadow: 0 20px 40px -15px rgba(79, 70, 229, 0.15);
+}
+
+.skill-category-card:hover::before {
+  background: linear-gradient(to bottom right, #4f46e5, #0d9488);
+}
+
+/* ==========================================================================
+   CSS Scroll-Driven Animations (SDA)
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    
+    /* 1. Shrinking Sticky Header on Scroll */
+    @keyframes shrink-header {
+      to {
+        height: 64px;
+        background-color: rgba(13, 18, 34, 0.85);
+        backdrop-filter: blur(16px);
+        border-color: rgba(255, 255, 255, 0.08);
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
+      }
+    }
+    #main-header {
+      animation: shrink-header linear both;
+      animation-timeline: scroll(y);
+      animation-range: 0px 150px;
+    }
+
+    /* 2. Parallax Scrolling on Hero Background & Midground layers */
+    @keyframes parallax-bg {
+      to {
+        transform: translateY(20%);
+      }
+    }
+    @keyframes parallax-mid {
+      to {
+        transform: translateY(40%);
+      }
+    }
+    
+    .parallax-container {
+      view-timeline: --hero-timeline block;
+    }
+    .bg-layer {
+      animation: parallax-bg linear both;
+      animation-timeline: --hero-timeline;
+      animation-range: exit;
+    }
+    .mid-layer {
+      animation: parallax-mid linear both;
+      animation-timeline: --hero-timeline;
+      animation-range: exit;
+    }
+
+    /* 3. Section Scroll-entry Reveals (Fades & Upward translation) */
+    @keyframes scroll-fade-up {
+      from {
+        opacity: 0.3;
+        transform: translateY(60px) scale(0.96);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    
+    .scroll-reveal {
+      animation: scroll-fade-up linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 35%;
+    }
+    
+    /* Alternating timelines for experience timeline items */
+    .relative.pl-8:nth-child(even) {
+      transform-origin: left center;
+    }
+    .relative.pl-8:nth-child(odd) {
+      transform-origin: left center;
+    }
+  }
+}
+
+/* ==========================================================================
+   Fallback Styles for Unsupported Browsers (No SDA Support)
+   ========================================================================== */
+
+.no-sda .scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.no-sda .scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.no-sda #main-header.scrolled {
+  height: 64px !important;
+  background-color: rgba(13, 18, 34, 0.9) !important;
+  backdrop-filter: blur(16px) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3) !important;
+}
+

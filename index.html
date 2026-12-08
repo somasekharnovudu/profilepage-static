@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Novudu Soma Sekhar | Portfolio & Profile Page</title>
-  <meta name="description" content="Professional portfolio and profile page of Novudu Soma Sekhar, Associate Consultant and Full-Stack Developer with 8.5+ years of experience in React, Node.js, and AWS Serverless.">
-  
+  <title>Novudu Soma Sekhar | Profile Page</title>
+  <meta name="description"
+    content="Professional portfolio and profile page of Novudu Soma Sekhar, Associate Consultant and Full-Stack Developer with 8.5+ years of experience in React, Node.js, AWS Serverless, and AI-assisted development (GitHub Copilot, Claude).">
+
   <!-- Google Fonts: Outfit & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
   <!-- Tailwind CSS v3 CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -34,56 +38,84 @@
       }
     }
   </script>
-  
+
   <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  
+
   <!-- Custom Styles -->
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body class="bg-[#0b0f19] text-slate-100 font-sans selection:bg-teal-500 selection:text-slate-900 overflow-x-hidden">
 
   <!-- Fixed Glowing Background Glows -->
-  <div class="fixed top-[-20%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-teal-500/10 blur-[120px] pointer-events-none z-0"></div>
-  <div class="fixed bottom-[-20%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-indigo-500/10 blur-[120px] pointer-events-none z-0"></div>
+  <div
+    class="fixed top-[-20%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-teal-500/10 blur-[120px] pointer-events-none z-0">
+  </div>
+  <div
+    class="fixed bottom-[-20%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-indigo-500/10 blur-[120px] pointer-events-none z-0">
+  </div>
 
   <!-- Header / Navigation -->
-  <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-transparent backdrop-blur-none">
+  <header id="main-header"
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-transparent backdrop-blur-none">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="#hero" class="flex items-center gap-2 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-500 to-indigo-500 flex items-center justify-center text-white font-display font-bold text-lg shadow-lg shadow-teal-500/20 group-hover:scale-105 transition-transform duration-300">
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-500 to-indigo-500 flex items-center justify-center text-white font-display font-bold text-lg shadow-lg shadow-teal-500/20 group-hover:scale-105 transition-transform duration-300">
           N
         </div>
-        <span class="font-display font-bold text-xl tracking-tight bg-gradient-to-r from-white to-slate-300 bg-clip-text text-transparent group-hover:text-teal-400 transition-colors duration-300">Soma Sekhar</span>
+        <span
+          class="font-display font-bold text-xl tracking-tight bg-gradient-to-r from-white to-slate-300 bg-clip-text text-transparent group-hover:text-teal-400 transition-colors duration-300">Soma
+          Sekhar</span>
       </a>
 
       <!-- Desktop Nav Links -->
       <nav class="hidden md:flex items-center gap-8">
-        <a href="#hero" class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Home</a>
-        <a href="#about" class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">About</a>
-        <a href="#experience" class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Experience</a>
-        <a href="#projects" class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Projects</a>
-        <a href="#skills" class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Skills</a>
-        <a href="#education" class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Education</a>
-        <a href="#contact" class="px-5 py-2 rounded-xl bg-white/5 border border-white/10 text-sm font-medium text-white hover:bg-white/10 hover:border-teal-500/50 shadow-sm transition-all duration-300">Contact Me</a>
+        <a href="#hero"
+          class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Home</a>
+        <a href="#about"
+          class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">About</a>
+        <a href="#experience"
+          class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Experience</a>
+        <a href="#projects"
+          class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Projects</a>
+        <a href="#skills"
+          class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Skills</a>
+        <a href="#education"
+          class="text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200">Education</a>
+        <a href="#contact"
+          class="px-5 py-2 rounded-xl bg-white/5 border border-white/10 text-sm font-medium text-white hover:bg-white/10 hover:border-teal-500/50 shadow-sm transition-all duration-300">Contact
+          Me</a>
       </nav>
 
       <!-- Mobile Nav Toggle -->
-      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-colors focus:outline-none" aria-label="Toggle menu">
+      <button id="mobile-menu-btn"
+        class="md:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-colors focus:outline-none"
+        aria-label="Toggle menu">
         <i data-lucide="menu" class="w-6 h-6"></i>
       </button>
     </div>
 
     <!-- Mobile Dropdown Menu -->
-    <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-[#0d1222]/95 border-b border-white/5 backdrop-blur-xl transition-all duration-300">
+    <div id="mobile-menu"
+      class="hidden md:hidden absolute top-20 left-0 w-full bg-[#0d1222]/95 border-b border-white/5 backdrop-blur-xl transition-all duration-300">
       <div class="px-6 py-6 flex flex-col gap-4">
-        <a href="#hero" class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Home</a>
-        <a href="#about" class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">About</a>
-        <a href="#experience" class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Experience</a>
-        <a href="#projects" class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Projects</a>
-        <a href="#skills" class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Skills</a>
-        <a href="#education" class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Education</a>
-        <a href="#contact" class="mobile-nav-link px-5 py-3 rounded-xl bg-gradient-to-r from-teal-500 to-indigo-500 text-center font-semibold text-white shadow-lg shadow-teal-500/10">Contact Me</a>
+        <a href="#hero"
+          class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Home</a>
+        <a href="#about"
+          class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">About</a>
+        <a href="#experience"
+          class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Experience</a>
+        <a href="#projects"
+          class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Projects</a>
+        <a href="#skills"
+          class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Skills</a>
+        <a href="#education"
+          class="mobile-nav-link text-lg font-medium text-slate-300 hover:text-white py-2 border-b border-white/5">Education</a>
+        <a href="#contact"
+          class="mobile-nav-link px-5 py-3 rounded-xl bg-gradient-to-r from-teal-500 to-indigo-500 text-center font-semibold text-white shadow-lg shadow-teal-500/10">Contact
+          Me</a>
       </div>
     </div>
   </header>
@@ -94,29 +126,33 @@
     <div class="parallax-container absolute inset-0 z-0">
       <!-- Background Layer (Parallax Image) -->
       <div class="parallax-layer bg-layer" style="background-image: url('assets/hero_parallax_bg.png');"></div>
-      
+
       <!-- Tech Logo Floaters (Midground Layer) -->
       <div class="parallax-layer mid-layer hidden md:block">
         <div class="floating-tech-nodes max-w-7xl mx-auto w-full h-full relative">
           <!-- Floating React Node -->
-          <div class="tech-node absolute top-[25%] left-[10%] bg-sky-950/40 border border-sky-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-slow">
+          <div
+            class="tech-node absolute top-[25%] left-[10%] bg-sky-950/40 border border-sky-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-slow">
             <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
             <span class="font-display font-medium text-sm text-sky-200">React & Redux</span>
           </div>
           <!-- Floating Node.js Node -->
-          <div class="tech-node absolute top-[15%] right-[15%] bg-emerald-950/40 border border-emerald-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-medium">
+          <div
+            class="tech-node absolute top-[15%] right-[15%] bg-emerald-950/40 border border-emerald-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-medium">
             <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
             <span class="font-display font-medium text-sm text-emerald-200">Node.js</span>
           </div>
           <!-- Floating AWS Node -->
-          <div class="tech-node absolute bottom-[35%] right-[20%] bg-amber-950/40 border border-amber-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-fast">
+          <div
+            class="tech-node absolute bottom-[35%] right-[20%] bg-amber-950/40 border border-amber-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-fast">
             <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
             <span class="font-display font-medium text-sm text-amber-200">AWS Serverless</span>
           </div>
-          <!-- Floating JavaScript Node -->
-          <div class="tech-node absolute bottom-[20%] left-[15%] bg-yellow-950/40 border border-yellow-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-medium">
-            <span class="w-2.5 h-2.5 rounded-full bg-yellow-400"></span>
-            <span class="font-display font-medium text-sm text-yellow-200">TypeScript</span>
+          <!-- Floating AI Tools Node -->
+          <div
+            class="tech-node absolute bottom-[20%] left-[15%] bg-violet-950/40 border border-violet-400/20 px-4 py-3 rounded-2xl flex items-center gap-2 backdrop-blur-md shadow-xl animate-float-medium">
+            <span class="w-2.5 h-2.5 rounded-full bg-violet-400"></span>
+            <span class="font-display font-medium text-sm text-violet-200">AI Tools (Copilot, Claude)</span>
           </div>
         </div>
       </div>
@@ -124,27 +160,33 @@
 
     <!-- Foreground Content (Hero Content) -->
     <div class="relative z-10 max-w-5xl mx-auto px-6 text-center pt-24">
-      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-wider text-teal-400 uppercase mb-6 backdrop-blur-md">
+      <div
+        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-wider text-teal-400 uppercase mb-6 backdrop-blur-md">
         <span class="flex h-2 w-2 relative">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
         </span>
-        Associate Consultant | Virtusa
+        Senior Consultant | Virtusa
       </div>
-      
+
       <h1 class="font-display font-extrabold text-5xl md:text-8xl tracking-tight text-white mb-6 leading-tight">
         Novudu Soma Sekhar
       </h1>
-      
+
       <p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-300 font-normal leading-relaxed mb-10">
-        Over <span class="text-teal-400 font-semibold">8.5 Years</span> of experience in Information Technology. Specializing in developing, deploying, and optimizing robust full-stack web applications and scalable client/server architectures.
+        Over <span class="text-teal-400 font-semibold">9.5 Years</span> of experience in Information Technology.
+        Specializing in developing, deploying, and optimizing robust full-stack web applications and scalable
+        client/server architectures using <span class="text-teal-400 font-semibold">React, Node.js, AWS</span> and
+        AI-assisted development with <span class="text-violet-400 font-semibold">GitHub Copilot & Claude</span>.
       </p>
-      
+
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#projects" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-teal-500 to-indigo-500 text-white font-semibold shadow-lg shadow-teal-500/20 hover:shadow-teal-500/40 hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-2">
+        <a href="#projects"
+          class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-teal-500 to-indigo-500 text-white font-semibold shadow-lg shadow-teal-500/20 hover:shadow-teal-500/40 hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-2">
           View Projects <i data-lucide="arrow-down" class="w-5 h-5"></i>
         </a>
-        <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 hover:border-white/20 hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-md">
+        <a href="#contact"
+          class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 hover:border-white/20 hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-md">
           Get in Touch <i data-lucide="mail" class="w-5 h-5"></i>
         </a>
       </div>
@@ -162,16 +204,20 @@
   <!-- About Me Section -->
   <section id="about" class="relative py-24 md:py-32 z-10 overflow-hidden">
     <div class="max-w-7xl mx-auto px-6">
-      
+
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         <!-- Profile Picture / Card -->
         <div class="lg:col-span-5 flex justify-center scroll-reveal">
           <div class="relative group w-80 h-80 md:w-96 md:h-96">
             <!-- Glowing gradient ring -->
-            <div class="absolute inset-0 bg-gradient-to-tr from-teal-500 to-indigo-500 rounded-3xl blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500"></div>
+            <div
+              class="absolute inset-0 bg-gradient-to-tr from-teal-500 to-indigo-500 rounded-3xl blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500">
+            </div>
             <!-- Interactive card container -->
-            <div class="relative w-full h-full rounded-3xl bg-slate-900 border border-white/10 overflow-hidden shadow-2xl p-4 flex flex-col items-center justify-center gap-4 transition-transform duration-500 group-hover:scale-[1.02]">
-              <img src="assets/developer_avatar.png" alt="Novudu Soma Sekhar" class="w-64 h-64 md:w-72 md:h-72 rounded-2xl object-cover border border-white/10">
+            <div
+              class="relative w-full h-full rounded-3xl bg-slate-900 border border-white/10 overflow-hidden shadow-2xl p-4 flex flex-col items-center justify-center gap-4 transition-transform duration-500 group-hover:scale-[1.02]">
+              <img src="assets/developer_avatar.png" alt="Novudu Soma Sekhar"
+                class="w-64 h-64 md:w-72 md:h-72 rounded-2xl object-cover border border-white/10">
               <div class="text-center">
                 <p class="font-display font-bold text-xl text-white">Novudu Soma Sekhar</p>
                 <p class="text-sm text-teal-400 font-medium">Hyderabad, Telangana</p>
@@ -182,46 +228,59 @@
 
         <!-- Biography Content -->
         <div class="lg:col-span-7 space-y-6 scroll-reveal">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">
             About Me
           </div>
           <h2 class="font-display font-extrabold text-4xl md:text-5xl text-white tracking-tight leading-tight">
-            Consultant Dedicated to <span class="bg-gradient-to-r from-teal-400 to-indigo-400 bg-clip-text text-transparent">Digital Craftsmanship</span>
+            Consultant Dedicated to <span
+              class="bg-gradient-to-r from-teal-400 to-indigo-400 bg-clip-text text-transparent">Digital
+              Craftsmanship</span>
           </h2>
           <p class="text-slate-300 text-base md:text-lg leading-relaxed font-normal">
-            As an Associate Consultant at Virtusa Consulting, I bring a robust track record of building performant client/server and web applications. Over the last 8+ years, I have worked alongside cross-functional engineering teams, turning complex wireframes and product designs into scalable, pixel-perfect digital solutions.
+            As an Associate Consultant at Virtusa Consulting, I bring a robust track record of building performant
+            client/server and web applications. Over the last 8+ years, I have worked alongside cross-functional
+            engineering teams, turning complex wireframes and product designs into scalable, pixel-perfect digital
+            solutions.
           </p>
           <p class="text-slate-300 text-base md:text-lg leading-relaxed font-normal">
-            I am highly skilled in architecting systems on the frontend using **React, Redux, and modern JavaScript/ES6**, and on the backend utilizing **Node.js, Express, and AWS Serverless Frameworks**. I am passionate about clean code, robust unit testing, and performance optimization.
+            I am highly skilled in architecting systems on the frontend using **React, Redux, and modern
+            JavaScript/ES6**, and on the backend utilizing **Node.js, Express, and AWS Serverless Frameworks**. I
+            actively leverage **AI tools like GitHub Copilot and Claude** to accelerate development, refactor code, and
+            enhance productivity. I am passionate about clean code, robust unit testing, and performance optimization.
           </p>
 
           <!-- Core stats grid -->
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-6">
-            <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-teal-500/30 transition-all duration-300">
+            <div
+              class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-teal-500/30 transition-all duration-300">
               <p class="font-display font-extrabold text-3xl md:text-4xl text-white mb-1">8.5+</p>
               <p class="text-xs font-medium text-slate-400 tracking-wider uppercase">Years in Tech</p>
             </div>
-            <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-indigo-500/30 transition-all duration-300">
-              <p class="font-display font-extrabold text-3xl md:text-4xl text-white mb-1">7+</p>
+            <div
+              class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-indigo-500/30 transition-all duration-300">
+              <p class="font-display font-extrabold text-3xl md:text-4xl text-white mb-1">9+</p>
               <p class="text-xs font-medium text-slate-400 tracking-wider uppercase">Key Projects</p>
             </div>
-            <div class="p-5 rounded-2xl bg-white/5 border border-white/10 col-span-2 sm:col-span-1 hover:border-emerald-500/30 transition-all duration-300">
+            <div
+              class="p-5 rounded-2xl bg-white/5 border border-white/10 col-span-2 sm:col-span-1 hover:border-emerald-500/30 transition-all duration-300">
               <p class="font-display font-extrabold text-3xl md:text-4xl text-white mb-1">100%</p>
               <p class="text-xs font-medium text-slate-400 tracking-wider uppercase">Commitment</p>
             </div>
           </div>
         </div>
       </div>
-      
+
     </div>
   </section>
 
   <!-- Work Experience Timeline Section -->
   <section id="experience" class="relative py-24 md:py-32 bg-[#090d16]/80 border-y border-white/5 z-10">
     <div class="max-w-5xl mx-auto px-6">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 scroll-reveal">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">
           Professional History
         </div>
         <h2 class="font-display font-extrabold text-4xl md:text-5xl text-white tracking-tight">
@@ -233,48 +292,59 @@
       </div>
 
       <div class="relative border-l-2 border-slate-800 ml-4 md:ml-32 py-4 space-y-12">
-        
+
         <!-- Experience Item 1 -->
         <div class="relative pl-8 md:pl-12 group scroll-reveal">
           <!-- Timeline point icon -->
-          <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-gradient-to-tr from-teal-500 to-indigo-500 flex items-center justify-center ring-4 ring-[#0b0f19] z-10">
+          <div
+            class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-gradient-to-tr from-teal-500 to-indigo-500 flex items-center justify-center ring-4 ring-[#0b0f19] z-10">
             <i data-lucide="briefcase" class="w-4 h-4 text-white"></i>
           </div>
 
           <!-- Date badge for large screens -->
           <div class="hidden md:block absolute -left-[140px] top-2 text-right w-24">
-            <span class="text-sm font-semibold text-teal-400 bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full">2017 - Pres.</span>
+            <span
+              class="text-sm font-semibold text-teal-400 bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full">2017
+              - Pres.</span>
           </div>
 
           <!-- Content Card -->
-          <div class="p-6 md:p-8 rounded-3xl bg-slate-900/60 border border-white/5 hover:border-teal-500/30 transition-all duration-300 shadow-xl group-hover:translate-x-1">
+          <div
+            class="p-6 md:p-8 rounded-3xl bg-slate-900/60 border border-white/5 hover:border-teal-500/30 transition-all duration-300 shadow-xl group-hover:translate-x-1">
             <div class="md:hidden inline-block mb-3">
-              <span class="text-xs font-semibold text-teal-400 bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full">Nov 2017 - Present</span>
+              <span
+                class="text-xs font-semibold text-teal-400 bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full">Nov
+                2017 - Present</span>
             </div>
-            
+
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
               <div>
                 <h3 class="font-display font-bold text-xl text-white">Associate Consultant</h3>
                 <p class="text-slate-400 text-sm font-medium">Virtusa Consulting PVT Ltd, Hyderabad-Telangana</p>
               </div>
               <div class="flex items-center gap-2">
-                <span class="px-3 py-1 rounded-lg bg-teal-950/50 border border-teal-500/20 text-xs font-semibold text-teal-400">Full-Time</span>
+                <span
+                  class="px-3 py-1 rounded-lg bg-teal-950/50 border border-teal-500/20 text-xs font-semibold text-teal-400">Full-Time</span>
               </div>
             </div>
 
             <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-4">
-              Leading the development of complex platform applications and interactive dashboard interfaces. Responsible for translating business logic, user stories, and wireframes into clean, performant, and testable codebase components.
+              Leading the development of complex platform applications and interactive dashboard interfaces. Responsible
+              for translating business logic, user stories, and wireframes into clean, performant, and testable codebase
+              components.
             </p>
 
             <!-- Collapsible details or list -->
             <div class="space-y-2 text-sm text-slate-400 border-t border-white/5 pt-4">
               <div class="flex gap-2">
                 <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
-                <span>Directly interact with clients to dissect product design specifications and engineer technical architectures.</span>
+                <span>Directly interact with clients to dissect product design specifications and engineer technical
+                  architectures.</span>
               </div>
               <div class="flex gap-2">
                 <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
-                <span>Architect robust React and Redux/MobX state machines to coordinate complex multi-step workflows.</span>
+                <span>Architect robust React and Redux/MobX state machines to coordinate complex multi-step
+                  workflows.</span>
               </div>
               <div class="flex gap-2">
                 <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
@@ -282,7 +352,13 @@
               </div>
               <div class="flex gap-2">
                 <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
-                <span>Write complete test suites utilizing Jest, Enzyme, and Playwright for maximum web UI reliability.</span>
+                <span>Write complete test suites utilizing Jest, Enzyme, and Playwright for maximum web UI
+                  reliability.</span>
+              </div>
+              <div class="flex gap-2">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-violet-500 shrink-0 mt-0.5"></i>
+                <span>Leverage AI tools (GitHub Copilot, Claude) for accelerated development, code refactoring, and
+                  debugging.</span>
               </div>
             </div>
           </div>
@@ -291,19 +367,24 @@
         <!-- Experience Item 2 -->
         <div class="relative pl-8 md:pl-12 group scroll-reveal">
           <!-- Timeline point icon -->
-          <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-slate-800 border-2 border-slate-700 flex items-center justify-center ring-4 ring-[#0b0f19] z-10">
+          <div
+            class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-slate-800 border-2 border-slate-700 flex items-center justify-center ring-4 ring-[#0b0f19] z-10">
             <i data-lucide="briefcase" class="w-4 h-4 text-slate-400"></i>
           </div>
 
           <!-- Date badge for large screens -->
           <div class="hidden md:block absolute -left-[140px] top-2 text-right w-24">
-            <span class="text-sm font-semibold text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded-full">2017</span>
+            <span
+              class="text-sm font-semibold text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded-full">2017</span>
           </div>
 
           <!-- Content Card -->
-          <div class="p-6 md:p-8 rounded-3xl bg-slate-900/40 border border-white/5 hover:border-indigo-500/20 transition-all duration-300 shadow-xl group-hover:translate-x-1">
+          <div
+            class="p-6 md:p-8 rounded-3xl bg-slate-900/40 border border-white/5 hover:border-indigo-500/20 transition-all duration-300 shadow-xl group-hover:translate-x-1">
             <div class="md:hidden inline-block mb-3">
-              <span class="text-xs font-semibold text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded-full">Jan 2017 - Aug 2017</span>
+              <span
+                class="text-xs font-semibold text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded-full">Jan
+                2017 - Aug 2017</span>
             </div>
 
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
@@ -317,7 +398,8 @@
             </div>
 
             <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-4">
-              Engineered and maintained hospital management systems. Developed complex modules covering the entire hospital patient cycle from appointments and inventory management to medical reporting.
+              Engineered and maintained hospital management systems. Developed complex modules covering the entire
+              hospital patient cycle from appointments and inventory management to medical reporting.
             </p>
 
             <div class="space-y-2 text-sm text-slate-400 border-t border-white/5 pt-4">
@@ -340,127 +422,221 @@
   <!-- Projects Showcase Section -->
   <section id="projects" class="relative py-24 md:py-32 z-10">
     <div class="max-w-7xl mx-auto px-6">
-      
+
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 scroll-reveal">
         <div class="space-y-4">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-xs font-semibold text-emerald-400">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-xs font-semibold text-emerald-400">
             Case Studies
           </div>
           <h2 class="font-display font-extrabold text-4xl md:text-5xl text-white tracking-tight">
             Featured Projects
           </h2>
           <p class="text-slate-400 max-w-xl">
-            A showcase of application environments, database pipelines, and interactive interfaces built throughout my career.
+            A showcase of application environments, database pipelines, and interactive interfaces built throughout my
+            career.
           </p>
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        
-        <!-- Project 1 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
-          <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
+
+        <!-- Project 1: AI-Underwriter -->
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-violet-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+          <div class="h-4 bg-gradient-to-r from-violet-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">Consultant</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
-                  <i data-lucide="layers" class="w-4 h-4"></i>
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-violet-500/10 border border-violet-500/20 text-xs font-semibold text-violet-400">Lead
+                  Consultant</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-violet-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                  <i data-lucide="bot" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">Platform Apps</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-violet-300 transition-colors duration-300">
+                AI-Underwriter</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                Small Factor applications designed for specific enterprise workflows including DMS (Document Management System), Doxville, Doxgen, AWAI, UPP, and data migration scripts using AWS Glue jobs.
+                An AI-supported underwriting platform powered by AI agents for automated data extraction, submission
+                prioritization, priority indication, and submission clearance. Features role-based dashboards,
+                submission editing, role management & Superadmin controls, an Operations UI, and integrated document
+                management sections.
               </p>
             </div>
             <div class="space-y-4">
               <div class="flex flex-wrap gap-2">
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">React</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Redux</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">MobX</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">AWS SDK</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Tailwind</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Tailwind
+                  CSS</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">React
+                  Icons</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Material
+                  React Table</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-violet-950/50 border border-violet-500/20 text-xs text-violet-300">AI
+                  Agents</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Data
+                  Extraction</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Project 2 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+        <!-- Project 2: Doxgen -->
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
           <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">Consultant</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
-                  <i data-lucide="dollar-sign" class="w-4 h-4"></i>
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">Consultant</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                  <i data-lucide="file-text" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">Exchange Rates Portal</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                Doxgen</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                A finance portal fetching 3rd party currencies. Features user interfaces for auditing, approvals, missing currencies entry, and a downstream notification system for financial workflows.
+                Document generation system from templates with UI to promote templates to higher environments for users.
+                Enables dynamic document creation and seamless template management across deployment stages.
               </p>
             </div>
             <div class="space-y-4">
               <div class="flex flex-wrap gap-2">
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">React</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Redux</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">CSS</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">REST API</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Tailwind
+                  CSS</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">AWS
+                  Serverless</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Micro
+                  Services</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">CloudWatch
+                  Dashboard</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">DynamoDB</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">S3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Doxville -->
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+          <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
+          <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">Consultant</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                  <i data-lucide="database" class="w-4 h-4"></i>
+                </div>
+              </div>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                Doxville</h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Document storage system for applications in AWS using React, Node.js Serverless, and DynamoDB with user
+                access controls. Secure document management with role-based permissions and scalable serverless
+                architecture.
+              </p>
+            </div>
+            <div class="space-y-4">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">React</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Tailwind
+                  CSS</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">AWS
+                  Serverless</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Micro
+                  Services</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">CloudWatch
+                  Dashboard</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">DynamoDB</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">S3</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">SharePoint
+                  Integration</span>
               </div>
             </div>
           </div>
         </div>
 
         <!-- Project 3 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
           <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">Assoc. Consultant</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">Assoc.
+                  Consultant</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
                   <i data-lucide="shield" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">FACT by AWAC</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                FACT by AWAC</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                A collaboration tool between underwriters and global coordinators for multi-national policy programs. Covers research, claims, and regulatory policy verification workflows.
+                A collaboration tool between underwriters and global coordinators for multi-national policy programs.
+                Covers research, claims, and regulatory policy verification workflows.
               </p>
             </div>
             <div class="space-y-4">
               <div class="flex flex-wrap gap-2">
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">React</span>
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Redux</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Material UI</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Node.js</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Mongo DB</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Material
+                  UI</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Node.js</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Mongo
+                  DB</span>
               </div>
             </div>
           </div>
         </div>
 
         <!-- Project 4 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
           <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">Engineer</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">Engineer</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
                   <i data-lucide="database" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">Prudential Data Lake</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                Prudential Data Lake</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                An automated data pipe that transforms legacy relational data into non-relational schemas using business-defined translation rules. Utilizes message queues to ingest and direct records.
+                An automated data pipe that transforms legacy relational data into non-relational schemas using
+                business-defined translation rules. Utilizes message queues to ingest and direct records.
               </p>
             </div>
             <div class="space-y-4">
               <div class="flex flex-wrap gap-2">
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">JavaScript</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">JavaScript</span>
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Docker</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Couchbase DB</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Couchbase
+                  DB</span>
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">ETL</span>
               </div>
             </div>
@@ -468,45 +644,60 @@
         </div>
 
         <!-- Project 5 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
           <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">Engineer</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">Engineer</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
                   <i data-lucide="globe" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">AIG MNP</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                AIG MNP</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                A multinational insurance platform managing international policy program states, synchronizing data across regional agencies and syncing updates into legacy host mainframe files.
+                A multinational insurance platform managing international policy program states, synchronizing data
+                across regional agencies and syncing updates into legacy host mainframe files.
               </p>
             </div>
             <div class="space-y-4">
               <div class="flex flex-wrap gap-2">
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Angular</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">TypeScript</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">REST Client</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Angular</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">TypeScript</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">REST
+                  Client</span>
               </div>
             </div>
           </div>
         </div>
 
         <!-- Project 6 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
           <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">Engineer</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">Engineer</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
                   <i data-lucide="users" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">MetLife GSSP User Maintenance</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                MetLife GSSP User Maintenance</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                An administrative dashboard system governing organization rules, featuring structured role hierarchies, and complete audit tracking logs for modifications.
+                An administrative dashboard system governing organization rules, featuring structured role hierarchies,
+                and complete audit tracking logs for modifications.
               </p>
             </div>
             <div class="space-y-4">
@@ -514,33 +705,42 @@
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">React</span>
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Remix</span>
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">CSS</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Auth Modules</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Auth
+                  Modules</span>
               </div>
             </div>
           </div>
         </div>
 
         <!-- Project 7 -->
-        <div class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
+        <div
+          class="project-card group rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 overflow-hidden shadow-2xl transition-all duration-300 flex flex-col scroll-reveal">
           <div class="h-4 bg-gradient-to-r from-teal-500 to-indigo-500"></div>
           <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-xs font-semibold text-slate-400">Assoc. Engineer</span>
-                <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-xs font-semibold text-slate-400">Assoc.
+                  Engineer</span>
+                <div
+                  class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 group-hover:text-teal-400 group-hover:bg-slate-700/50 transition-colors duration-300">
                   <i data-lucide="activity" class="w-4 h-4"></i>
                 </div>
               </div>
-              <h3 class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">Jaslok Hospital</h3>
+              <h3
+                class="font-display font-bold text-xl text-white group-hover:text-teal-300 transition-colors duration-300">
+                Jaslok Hospital</h3>
               <p class="text-slate-400 text-sm leading-relaxed">
-                Hospital portal management interface regulating medical processes: clinical scheduling, medicine inventory control, and medical laboratory analysis report generation.
+                Hospital portal management interface regulating medical processes: clinical scheduling, medicine
+                inventory control, and medical laboratory analysis report generation.
               </p>
             </div>
             <div class="space-y-4">
               <div class="flex flex-wrap gap-2">
                 <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">Ext JS</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">MVC Architecture</span>
-                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">SQL Server</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">MVC
+                  Architecture</span>
+                <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-slate-300">SQL
+                  Server</span>
               </div>
             </div>
           </div>
@@ -553,9 +753,10 @@
   <!-- Skills Interactive Section -->
   <section id="skills" class="relative py-24 md:py-32 bg-[#090d16]/80 border-y border-white/5 z-10">
     <div class="max-w-7xl mx-auto px-6">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-20 space-y-4 scroll-reveal">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">
           Superpowers
         </div>
         <h2 class="font-display font-extrabold text-4xl md:text-5xl text-white tracking-tight">
@@ -567,11 +768,13 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        
+
         <!-- Category: Languages -->
-        <div class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:shadow-2xl hover:shadow-teal-500/5 transition-all duration-300 space-y-6 scroll-reveal">
+        <div
+          class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:shadow-2xl hover:shadow-teal-500/5 transition-all duration-300 space-y-6 scroll-reveal">
           <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-2xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400">
+            <div
+              class="w-12 h-12 rounded-2xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400">
               <i data-lucide="code-2" class="w-6 h-6"></i>
             </div>
             <div>
@@ -581,24 +784,35 @@
           </div>
           <div class="space-y-4">
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">JavaScript / ES6</span><span class="text-teal-400">Expert</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-teal-500 to-indigo-500 w-[95%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">JavaScript /
+                  ES6</span><span class="text-teal-400">Expert</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-teal-500 to-indigo-500 w-[95%] rounded-full"></div>
+              </div>
             </div>
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">TypeScript</span><span class="text-teal-400">Advanced</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-teal-500 to-indigo-500 w-[85%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">TypeScript</span><span
+                  class="text-teal-400">Advanced</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-teal-500 to-indigo-500 w-[85%] rounded-full"></div>
+              </div>
             </div>
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">HTML5 / CSS3</span><span class="text-teal-400">Expert</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-teal-500 to-indigo-500 w-[95%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">HTML5 /
+                  CSS3</span><span class="text-teal-400">Expert</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-teal-500 to-indigo-500 w-[95%] rounded-full"></div>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Category: Libraries & frameworks -->
-        <div class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-indigo-500/30 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300 space-y-6 scroll-reveal">
+        <div
+          class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-indigo-500/30 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300 space-y-6 scroll-reveal">
           <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
+            <div
+              class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
               <i data-lucide="layout" class="w-6 h-6"></i>
             </div>
             <div>
@@ -608,24 +822,35 @@
           </div>
           <div class="space-y-4">
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">React & Redux / MobX</span><span class="text-indigo-400">Expert</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-indigo-500 to-teal-500 w-[95%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">React & Redux /
+                  MobX</span><span class="text-indigo-400">Expert</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-indigo-500 to-teal-500 w-[95%] rounded-full"></div>
+              </div>
             </div>
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Tailwind CSS & Bootstrap</span><span class="text-indigo-400">Expert</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-indigo-500 to-teal-500 w-[90%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Tailwind CSS &
+                  Bootstrap</span><span class="text-indigo-400">Expert</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-indigo-500 to-teal-500 w-[90%] rounded-full"></div>
+              </div>
             </div>
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Ext JS / jQuery / Angular</span><span class="text-indigo-400">Advanced</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-indigo-500 to-teal-500 w-[80%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Ext JS / jQuery /
+                  Angular</span><span class="text-indigo-400">Advanced</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-indigo-500 to-teal-500 w-[80%] rounded-full"></div>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Category: Backend & Database -->
-        <div class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-emerald-500/30 hover:shadow-2xl hover:shadow-emerald-500/5 transition-all duration-300 space-y-6 scroll-reveal">
+        <div
+          class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-emerald-500/30 hover:shadow-2xl hover:shadow-emerald-500/5 transition-all duration-300 space-y-6 scroll-reveal">
           <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+            <div
+              class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
               <i data-lucide="server" class="w-6 h-6"></i>
             </div>
             <div>
@@ -635,16 +860,63 @@
           </div>
           <div class="space-y-4">
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Node.js & Express</span><span class="text-emerald-400">Expert</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 w-[90%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Node.js &
+                  Express</span><span class="text-emerald-400">Expert</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 w-[90%] rounded-full"></div>
+              </div>
             </div>
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">AWS Serverless (Lambda, DynamoDB)</span><span class="text-emerald-400">Advanced</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 w-[85%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">AWS Serverless (Lambda,
+                  DynamoDB)</span><span class="text-emerald-400">Advanced</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 w-[85%] rounded-full"></div>
+              </div>
             </div>
             <div class="flex flex-col gap-1.5">
-              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Mongo DB & Couchbase DB</span><span class="text-emerald-400">Advanced</span></div>
-              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 w-[80%] rounded-full"></div></div>
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Mongo DB & Couchbase
+                  DB</span><span class="text-emerald-400">Advanced</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 w-[80%] rounded-full"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: AI-Assisted Development -->
+        <div
+          class="skill-category-card p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-violet-500/30 hover:shadow-2xl hover:shadow-violet-500/5 transition-all duration-300 space-y-6 scroll-reveal">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-12 h-12 rounded-2xl bg-violet-500/10 border border-violet-500/20 flex items-center justify-center text-violet-400">
+              <i data-lucide="bot" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-white">AI-Assisted Development</h3>
+              <p class="text-xs text-slate-400">Productivity & code acceleration</p>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">GitHub
+                  Copilot</span><span class="text-violet-400">Advanced</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-violet-500 to-indigo-500 w-[85%] rounded-full"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Claude
+                  (Anthropic)</span><span class="text-violet-400">Advanced</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-violet-500 to-indigo-500 w-[85%] rounded-full"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between text-sm font-medium"><span class="text-slate-300">Prompt Engineering & AI
+                  Workflows</span><span class="text-violet-400">Proficient</span></div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-violet-500 to-indigo-500 w-[80%] rounded-full"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -653,18 +925,39 @@
 
       <!-- Tech stack badges wrap -->
       <div class="mt-16 text-center space-y-6 scroll-reveal">
-        <h4 class="text-slate-400 text-sm font-semibold tracking-wider uppercase">Utilities & Tools I work with daily</h4>
+        <h4 class="text-slate-400 text-sm font-semibold tracking-wider uppercase">Utilities & Tools I work with daily
+        </h4>
         <div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Docker</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Git / GitHub</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">AWS Gluejob</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Enzyme & Jest</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Playwright</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Axios</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Mongoose</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Lodash</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Joi Validation</span>
-          <span class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Redux Thunk</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Docker</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Git
+            / GitHub</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">AWS
+            Gluejob</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Enzyme
+            & Jest</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Playwright</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Axios</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Mongoose</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Lodash</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Joi
+            Validation</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-sm font-medium text-slate-300 hover:border-teal-500/30 transition-colors duration-300">Redux
+            Thunk</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-violet-950/50 border border-violet-500/20 text-sm font-medium text-violet-300 hover:border-violet-500/50 transition-colors duration-300">GitHub
+            Copilot</span>
+          <span
+            class="px-4 py-2 rounded-xl bg-violet-950/50 border border-violet-500/20 text-sm font-medium text-violet-300 hover:border-violet-500/50 transition-colors duration-300">Claude</span>
         </div>
       </div>
 
@@ -674,9 +967,10 @@
   <!-- Education Section -->
   <section id="education" class="relative py-24 md:py-32 z-10">
     <div class="max-w-5xl mx-auto px-6">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 scroll-reveal">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400">
           Academic Foundations
         </div>
         <h2 class="font-display font-extrabold text-4xl md:text-5xl text-white tracking-tight">
@@ -688,11 +982,14 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        
+
         <!-- Degree 1 -->
-        <div class="p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between space-y-6 scroll-reveal">
+        <div
+          class="p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between space-y-6 scroll-reveal">
           <div class="space-y-4">
-            <div class="text-teal-400 font-semibold text-xs tracking-wider uppercase bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full w-max">2013 - 2016</div>
+            <div
+              class="text-teal-400 font-semibold text-xs tracking-wider uppercase bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full w-max">
+              2013 - 2016</div>
             <h3 class="font-display font-bold text-lg text-white">Bachelor of Sciences (B.Sc.)</h3>
             <p class="text-slate-400 text-sm">Adikavi Nannaya University, Rajahmundry-AP</p>
           </div>
@@ -701,14 +998,19 @@
               <span>Final Aggregate</span>
               <span class="text-teal-400 font-bold">79.5%</span>
             </div>
-            <div class="w-full h-1 bg-slate-800 rounded-full"><div class="h-full bg-teal-500 rounded-full w-[79.5%]"></div></div>
+            <div class="w-full h-1 bg-slate-800 rounded-full">
+              <div class="h-full bg-teal-500 rounded-full w-[79.5%]"></div>
+            </div>
           </div>
         </div>
 
         <!-- Degree 2 -->
-        <div class="p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between space-y-6 scroll-reveal">
+        <div
+          class="p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between space-y-6 scroll-reveal">
           <div class="space-y-4">
-            <div class="text-teal-400 font-semibold text-xs tracking-wider uppercase bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full w-max">2010 - 2012</div>
+            <div
+              class="text-teal-400 font-semibold text-xs tracking-wider uppercase bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full w-max">
+              2010 - 2012</div>
             <h3 class="font-display font-bold text-lg text-white">Intermediate Education</h3>
             <p class="text-slate-400 text-sm">Priyadarshini Junior College</p>
           </div>
@@ -717,14 +1019,19 @@
               <span>Final Aggregate</span>
               <span class="text-teal-400 font-bold">90.5%</span>
             </div>
-            <div class="w-full h-1 bg-slate-800 rounded-full"><div class="h-full bg-teal-500 rounded-full w-[90.5%]"></div></div>
+            <div class="w-full h-1 bg-slate-800 rounded-full">
+              <div class="h-full bg-teal-500 rounded-full w-[90.5%]"></div>
+            </div>
           </div>
         </div>
 
         <!-- Degree 3 -->
-        <div class="p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between space-y-6 scroll-reveal">
+        <div
+          class="p-6 md:p-8 rounded-3xl bg-slate-900 border border-white/10 hover:border-teal-500/30 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between space-y-6 scroll-reveal">
           <div class="space-y-4">
-            <div class="text-teal-400 font-semibold text-xs tracking-wider uppercase bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full w-max">2010 Grad</div>
+            <div
+              class="text-teal-400 font-semibold text-xs tracking-wider uppercase bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full w-max">
+              2010 Grad</div>
             <h3 class="font-display font-bold text-lg text-white">Board of Secondary Education</h3>
             <p class="text-slate-400 text-sm">A.E.L.C. High School</p>
           </div>
@@ -733,7 +1040,9 @@
               <span>Final Aggregate</span>
               <span class="text-teal-400 font-bold">82.3%</span>
             </div>
-            <div class="w-full h-1 bg-slate-800 rounded-full"><div class="h-full bg-teal-500 rounded-full w-[82.3%]"></div></div>
+            <div class="w-full h-1 bg-slate-800 rounded-full">
+              <div class="h-full bg-teal-500 rounded-full w-[82.3%]"></div>
+            </div>
           </div>
         </div>
 
@@ -744,26 +1053,30 @@
   <!-- Contact & Footer Section -->
   <section id="contact" class="relative py-24 md:py-32 bg-[#090d16]/80 border-t border-white/5 z-10 overflow-hidden">
     <div class="max-w-7xl mx-auto px-6">
-      
+
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
-        
+
         <!-- Contact Information -->
-        <div class="lg:col-span-5 space-y-8 scroll-reveal">
+        <div class="lg:col-span-12 space-y-8 scroll-reveal">
           <div class="space-y-4">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-xs font-semibold text-teal-400">
               Get in Touch
             </div>
             <h2 class="font-display font-extrabold text-4xl md:text-5xl text-white tracking-tight">
               Let's Discuss New Work
             </h2>
             <p class="text-slate-400 leading-relaxed">
-              Have a platform workflow that needs streamlining, a frontend interface that needs engineering, or an AWS Serverless environment that needs configuring? Let's connect.
+              Have a platform workflow that needs streamlining, a frontend interface that needs engineering, or an AWS
+              Serverless environment that needs configuring? Let's connect.
             </p>
           </div>
 
           <div class="space-y-6">
-            <a href="mailto:novudu.somasekhar702@gmail.com" class="flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 hover:border-teal-500/30 hover:translate-x-1 transition-all duration-300 group">
-              <div class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 group-hover:scale-110 transition-transform duration-300">
+            <a href="mailto:novudu.somasekhar702@gmail.com"
+              class="w-full flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 hover:border-teal-500/30 hover:translate-x-1 transition-all duration-300 group">
+              <div
+                class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 group-hover:scale-110 transition-transform duration-300">
                 <i data-lucide="mail" class="w-6 h-6"></i>
               </div>
               <div>
@@ -772,8 +1085,10 @@
               </div>
             </a>
 
-            <a href="tel:+918886801001" class="flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 hover:border-indigo-500/30 hover:translate-x-1 transition-all duration-300 group">
-              <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 group-hover:scale-110 transition-transform duration-300">
+            <a href="tel:+918886801001"
+              class="w-full flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 hover:border-indigo-500/30 hover:translate-x-1 transition-all duration-300 group">
+              <div
+                class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 group-hover:scale-110 transition-transform duration-300">
                 <i data-lucide="phone" class="w-6 h-6"></i>
               </div>
               <div>
@@ -782,8 +1097,21 @@
               </div>
             </a>
 
-            <div class="flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 group">
-              <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+            <a href="https://wa.me/918886801001" target="_blank" rel="noopener noreferrer"
+              class="w-full flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 hover:border-emerald-500/30 hover:translate-x-1 transition-all duration-300 group">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform duration-300">
+                <i data-lucide="message-circle" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider">WhatsApp Connect</p>
+                <p class="text-sm font-medium text-white">(+91) 8886801001</p>
+              </div>
+            </a>
+
+            <div class="w-full flex items-center gap-4 p-5 rounded-2xl bg-slate-900 border border-white/5 group">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
                 <i data-lucide="map-pin" class="w-6 h-6"></i>
               </div>
               <div>
@@ -794,60 +1122,17 @@
           </div>
         </div>
 
-        <!-- Contact Form -->
-        <div class="lg:col-span-7 scroll-reveal">
-          <div class="p-8 md:p-10 rounded-3xl bg-slate-900 border border-white/10 shadow-2xl relative">
-            <div class="absolute top-0 right-0 w-32 h-32 bg-teal-500/5 rounded-full blur-2xl"></div>
-            
-            <form id="contact-form" class="space-y-6 relative z-10">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div class="flex flex-col gap-2">
-                  <label for="name" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Your Name</label>
-                  <input type="text" id="name" required class="px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500/30 transition-all duration-300" placeholder="John Doe">
-                </div>
-                <div class="flex flex-col gap-2">
-                  <label for="email" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Email Address</label>
-                  <input type="email" id="email" required class="px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500/30 transition-all duration-300" placeholder="john@example.com">
-                </div>
-              </div>
-
-              <div class="flex flex-col gap-2">
-                <label for="subject" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Subject</label>
-                <input type="text" id="subject" required class="px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500/30 transition-all duration-300" placeholder="Project collaboration">
-              </div>
-
-              <div class="flex flex-col gap-2">
-                <label for="message" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Message</label>
-                <textarea id="message" rows="5" required class="px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500/30 transition-all duration-300 resize-none" placeholder="Hey Somasekhar, let's work together..."></textarea>
-              </div>
-
-              <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-teal-500 to-indigo-500 text-white font-semibold hover:shadow-lg hover:shadow-teal-500/20 active:scale-95 transition-all duration-300 flex items-center justify-center gap-2">
-                Send Message <i data-lucide="send" class="w-4 h-4"></i>
-              </button>
-            </form>
-
-            <!-- Success message toast/feedback (hidden initially) -->
-            <div id="toast-success" class="hidden absolute inset-0 bg-[#0d1222]/95 rounded-3xl flex flex-col items-center justify-center p-8 text-center space-y-4 transition-all duration-300 z-20">
-              <div class="w-16 h-16 rounded-full bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 animate-bounce">
-                <i data-lucide="check" class="w-8 h-8"></i>
-              </div>
-              <h3 class="font-display font-bold text-2xl text-white">Message Sent!</h3>
-              <p class="text-slate-400 text-sm max-w-sm">
-                Thank you for reaching out. I'll review your inquiry and get back to you shortly.
-              </p>
-              <button id="toast-close-btn" class="px-6 py-2 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors text-sm font-semibold text-white">
-                Send Another
-              </button>
-            </div>
-          </div>
-        </div>
-
       </div>
 
       <!-- Footer bottom -->
-      <div class="mt-24 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div
+        class="mt-24 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
         <p>© 2026 Novudu Soma Sekhar. All rights reserved.</p>
         <div class="flex items-center gap-6">
+          <a href="https://wa.me/918886801001" target="_blank" rel="noopener noreferrer"
+            class="hover:text-emerald-400 cursor-pointer flex items-center gap-1.5 transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+          </a>
           <span class="hover:text-teal-400 cursor-pointer">Privacy Policy</span>
           <span class="hover:text-teal-400 cursor-pointer">Terms of Service</span>
         </div>
@@ -859,4 +1144,5 @@
   <!-- JS Logic -->
   <script src="app.js"></script>
 </body>
+
 </html>
